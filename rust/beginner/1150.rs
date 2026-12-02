@@ -14,8 +14,7 @@ fn main() {
         if target <= start { continue; }
 
         for i in start..=target {
-            if acc > target { println!("acc: {}", acc); acc = i; break; }
-            acc += i;
+            if acc > target { acc = i; break; } acc += i;
         }
 
         break;
