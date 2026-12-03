@@ -9,8 +9,6 @@ fn main() {
     let mut actual: i32 = 1;
 
     if elements == 1 { println!("0"); return; }
-    // if elements == 2 { println!("0 1"); return; }
-    // if elements == 3 { println!("0 1 1"); return; }
     
     print!("0 1");
     for _ in 2..elements {
